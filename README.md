@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Ashish Kumar Singh: Backend &amp; Systems Engineer · AI Engineering Enthusiast. Cinematic title card: a black hole whose accretion disk is drawn from 1,635 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Ashish Kumar Singh: Backend &amp; Systems Engineer · AI Engineering Enthusiast. Cinematic title card: a black hole whose accretion disk is drawn from 1,649 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for HORIZON XXVII: 1 years on GitHub, 1,635 contributions in the last 12 months, 209 active days, longest streak 24 days, 1 stars, 3 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for HORIZON XXVII: 1 years on GitHub, 1,649 contributions in the last 12 months, 212 active days, longest streak 24 days, 1 stars, 3 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,7 +35,7 @@
 
 #### Flight log
 
-- `MSN-01` **[devSig](https://github.com/Asheesh18-codes/devSig)** · Signals from the developer ecosystem  
+- `MSN-01` **[devSig](https://github.com/Asheesh18-codes/devSig)** · A personalized developer inbox for the stack you use. Get tech news, official release notes, and updates from companies you follow. Watch GitHub repos for vulnerable, deprecated, or end-of-life dependencies, and get updates in one email on your schedule.  
   <sub>TypeScript</sub>
 - `MSN-02` **[Knowsphere](https://github.com/Asheesh18-codes/Knowsphere)** · KnowSphere is a document knowledge base that retrieves relevant passages and answers questions with verifiable citations.  
   <sub>Python</sub>
